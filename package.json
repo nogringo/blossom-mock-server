@@ -1,0 +1,47 @@
+{
+  "name": "blossom-mock-server",
+  "version": "0.1.0",
+  "description": "In-memory Blossom mock server for deterministic JavaScript tests.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nogringo/blossom-mock-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nogringo/blossom-mock-server/issues"
+  },
+  "homepage": "https://github.com/nogringo/blossom-mock-server#readme",
+  "keywords": [
+    "blossom",
+    "nostr",
+    "mock",
+    "test",
+    "server",
+    "blob"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "typescript": "latest",
+    "vitest": "latest"
+  }
+}
